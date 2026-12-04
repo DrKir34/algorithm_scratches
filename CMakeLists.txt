@@ -10,9 +10,6 @@ add_executable(algorithm_scratches data_structures/segment-tree/testing/sum.cpp
         algorithms/graph/undirected/shortest-paths/0-1-bfs.cpp
         algorithms/graph/undirected/shortest-paths/0-k-bfs.cpp
         algorithms/graph/undirected/shortest-paths/dijkstra-2.cpp
-        data_structures/segment-tree/implicit-segment-tree.cpp
-        data_structures/segment-tree/2d-segment-tree.cpp
-        data_structures/segment-tree/compress-segment-tree.cpp
         data_structures/heavy-light-decomposition/multiple-segtrees.cpp
         data_structures/heavy-light-decomposition/single-segtree.cpp
         algorithms/graph/directed/2-sat.cpp
@@ -23,4 +20,6 @@ add_executable(algorithm_scratches data_structures/segment-tree/testing/sum.cpp
         brute-test/array.cpp
         brute-test/binary_string.cpp
         brute-test/permutation.cpp
+        data_structures/segment-tree/simple-segment-tree.cpp
+        data_structures/segment-tree/lazy-segment-tree.cpp
 )
