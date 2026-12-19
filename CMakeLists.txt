@@ -23,4 +23,5 @@ add_executable(algorithm_scratches data_structures/segment-tree/testing/sum.cpp
         brute-test/array.cpp
         brute-test/binary_string.cpp
         brute-test/permutation.cpp
+        algorithms/graph/flows/min_cost_max_flow.cpp
 )
